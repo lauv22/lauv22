@@ -1,6 +1,6 @@
 {
   "username": "lauv22",
-  "fetched_at": "2026-12-16T17:17:48.495053+00:00",
+  "fetched_at": "2026-12-17T13:13:17.945757+00:00",
   "days": [
     {
       "date": "2025-12-14",
@@ -1059,6 +1059,10 @@
       "level": 2
     },
     {
+      "date": "2026-12-17",
+      "level": 0
+    },
+    {
       "date": "2025-12-19",
       "level": 0
     },
@@ -1476,7 +1480,7 @@
     }
   ],
   "stats": {
-    "current_streak": 2,
+    "current_streak": 0,
     "longest_streak": 141,
     "best_day": "2026-04-29",
     "monthly_totals": {
